@@ -1,0 +1,13 @@
+{
+  "version": "V7_HULK",
+  "architecture": "SE-ResNet-20 Dual Head",
+  "in_channels": 18,
+  "num_filters": 256,
+  "num_res_blocks": 20,
+  "policy_size": 20480,
+  "best_val_loss": 0.030174075044405294,
+  "author": "Ahmed Darwish",
+  "email": "eahmeddarwish@gmail.com",
+  "huggingface": "https://huggingface.co/engdarwish",
+  "github": "https://github.com/eahmeddarwish"
+}
